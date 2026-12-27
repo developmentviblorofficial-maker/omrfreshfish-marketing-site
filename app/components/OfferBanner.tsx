@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import { ArrowRight, Calendar, Crown, Fish, Star, Tag } from "lucide-react";
 import { BurstRays, MinimalFish } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 
 const offerTags = [
   { label: "Seafood combos", icon: Fish },
@@ -54,13 +55,20 @@ export default function OfferBanner() {
               </div>
 
               <div className="mt-7">
-                <a
+                <SpecularButton
                   href="#download-app"
-                  className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#ffb703] px-7 text-[15px] font-bold text-[#141918] shadow-sm transition-colors hover:bg-[#f5a600]"
+                  size="md"
+                  radius={999}
+                  tint="#ffb703"
+                  tintOpacity={1}
+                  textColor="#141918"
+                  lineColor="#ffffff"
+                  baseColor="#e5a000"
+                  className="h-12 px-7 text-[15px] font-bold"
                 >
                   <span>Explore Offers</span>
                   <ArrowRight className="h-4 w-4" strokeWidth={2.3} />
-                </a>
+                </SpecularButton>
               </div>
             </div>
 

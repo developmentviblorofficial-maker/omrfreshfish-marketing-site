@@ -1,5 +1,6 @@
 import React from "react";
 import { MinimalFish } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 import Image from "next/image";
 import { ArrowRight, Bell, ChevronDown, MapPin, Plus, Search } from "lucide-react";
 
@@ -50,18 +51,32 @@ export default function AppMockupSection() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
-            <a
+            <SpecularButton
               href="#footer"
-              className="inline-flex h-12 items-center justify-center rounded-full bg-[#087443] px-7 text-[15px] font-semibold text-white shadow-sm transition-colors hover:bg-[#065d35]"
+              size="md"
+              radius={999}
+              tint="#087443"
+              tintOpacity={1}
+              textColor="#ffffff"
+              lineColor="#a7f3d0"
+              baseColor="#065d35"
+              className="h-12 px-7 text-[15px] font-semibold"
             >
               Download the App
-            </a>
-            <a
+            </SpecularButton>
+            <SpecularButton
               href="#collection"
-              className="inline-flex h-12 items-center justify-center rounded-full border-[1.5px] border-[#087443] px-7 text-[15px] font-semibold text-[#087443] transition-colors hover:bg-[#087443] hover:text-white"
+              size="md"
+              radius={999}
+              tint="#ffffff"
+              tintOpacity={0.35}
+              textColor="#087443"
+              lineColor="#087443"
+              baseColor="#087443"
+              className="h-12 px-7 text-[15px] font-semibold"
             >
               Start Shopping
-            </a>
+            </SpecularButton>
           </div>
 
           <div className="mt-5 flex flex-wrap items-center gap-3">

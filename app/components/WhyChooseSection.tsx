@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import { ArrowRight, Fish, ShieldCheck, Smartphone, Truck } from "lucide-react";
 import { LeafPair, OutlineFishWatermark, MinimalFish } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 
 const reasons = [
   {
@@ -131,13 +132,20 @@ export default function WhyChooseSection() {
 
         {/* Bottom CTA */}
         <div className="mt-12 flex justify-center">
-          <a
+          <SpecularButton
             href="#freshness"
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#087443] px-8 text-[15px] font-semibold text-white shadow-[0_8px_22px_rgba(8,116,67,0.22)] transition-colors hover:bg-[#065d35]"
+            size="md"
+            radius={999}
+            tint="#087443"
+            tintOpacity={1}
+            textColor="#ffffff"
+            lineColor="#a7f3d0"
+            baseColor="#065d35"
+            className="h-12 px-8 text-[15px] font-semibold"
           >
             <span>Explore More</span>
             <ArrowRight className="h-4 w-4" strokeWidth={2.2} />
-          </a>
+          </SpecularButton>
         </div>
       </div>
     </section>

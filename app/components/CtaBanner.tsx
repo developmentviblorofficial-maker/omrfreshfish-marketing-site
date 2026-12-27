@@ -1,5 +1,6 @@
 import React from "react";
 import { MinimalFish } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 import Image from "next/image";
 
 export default function CtaBanner() {
@@ -29,18 +30,32 @@ export default function CtaBanner() {
           experience.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-          <a
+          <SpecularButton
             href="#collection"
-            className="inline-flex h-12 items-center justify-center rounded-full bg-[#ffb703] px-8 text-[15px] font-bold text-[#141918] shadow-sm transition-colors hover:bg-[#f5a600]"
+            size="md"
+            radius={999}
+            tint="#ffb703"
+            tintOpacity={1}
+            textColor="#141918"
+            lineColor="#ffffff"
+            baseColor="#e5a000"
+            className="h-12 px-8 text-[15px] font-bold"
           >
             Shop Now
-          </a>
-          <a
+          </SpecularButton>
+          <SpecularButton
             href="#download-app"
-            className="inline-flex h-12 items-center justify-center rounded-full bg-white px-8 text-[15px] font-bold text-[#141918] shadow-sm transition-colors hover:bg-[#e8f8ed]"
+            size="md"
+            radius={999}
+            tint="#ffffff"
+            tintOpacity={1}
+            textColor="#141918"
+            lineColor="#6ee7b7"
+            baseColor="#e5efe8"
+            className="h-12 px-8 text-[15px] font-bold"
           >
             Download App
-          </a>
+          </SpecularButton>
         </div>
       </div>
     </section>

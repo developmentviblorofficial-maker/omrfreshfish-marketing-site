@@ -1,6 +1,7 @@
 import React from "react";
 import { SplashDrops } from "./Decorations";
 import TiltedCard from "./TiltedCard";
+import SpecularButton from "./SpecularButton";
 
 export default function HeroSection() {
   return (
@@ -30,18 +31,32 @@ export default function HeroSection() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">
-            <a
+            <SpecularButton
               href="#collection"
-              className="inline-flex h-12 items-center justify-center rounded-full bg-[#ffb703] px-7 text-[15px] font-bold text-[#141918] shadow-sm transition-colors hover:bg-[#f5a600]"
+              size="md"
+              radius={999}
+              tint="#ffb703"
+              tintOpacity={1}
+              textColor="#141918"
+              lineColor="#ffffff"
+              baseColor="#e5a000"
+              className="h-12 px-7 text-[15px] font-bold"
             >
               Shop Fresh Seafood
-            </a>
-            <a
+            </SpecularButton>
+            <SpecularButton
               href="#download-app"
-              className="inline-flex h-12 items-center justify-center rounded-full border-[1.5px] border-[#087443] bg-transparent px-7 text-[15px] font-semibold text-[#087443] transition-colors hover:bg-[#087443] hover:text-white"
+              size="md"
+              radius={999}
+              tint="#ffffff"
+              tintOpacity={0.35}
+              textColor="#087443"
+              lineColor="#087443"
+              baseColor="#087443"
+              className="h-12 px-7 text-[15px] font-semibold"
             >
               Download Our App
-            </a>
+            </SpecularButton>
           </div>
         </div>
 

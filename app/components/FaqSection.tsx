@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { MinimalFish } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 import { ChevronDown } from "lucide-react";
 
 const faqs = [
@@ -78,12 +79,19 @@ export default function FaqSection() {
         </div>
 
         <div className="mt-7">
-          <a
+          <SpecularButton
             href="#support"
-            className="inline-flex h-11 items-center justify-center rounded-full border-[1.5px] border-[#087443] px-7 text-[14px] font-semibold text-[#087443] transition-colors hover:bg-[#087443] hover:text-white"
+            size="sm"
+            radius={999}
+            tint="#ffffff"
+            tintOpacity={0.5}
+            textColor="#087443"
+            lineColor="#087443"
+            baseColor="#087443"
+            className="h-11 px-7 text-[14px] font-semibold"
           >
             View All FAQs
-          </a>
+          </SpecularButton>
         </div>
       </div>
     </section>

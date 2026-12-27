@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { MinimalFish } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 
 export default function DiscoverSection() {
   return (
@@ -42,12 +43,19 @@ export default function DiscoverSection() {
           </p>
 
           <div className="mt-8">
-            <a
+            <SpecularButton
               href="#why-choose"
-              className="inline-flex h-12 items-center justify-center rounded-full bg-[#ffb703] px-7 text-[15px] font-bold text-[#141918] shadow-sm transition-colors hover:bg-[#f5a600]"
+              size="md"
+              radius={999}
+              tint="#ffb703"
+              tintOpacity={1}
+              textColor="#141918"
+              lineColor="#ffffff"
+              baseColor="#e5a000"
+              className="h-12 px-7 text-[15px] font-bold"
             >
               Discover Our Story
-            </a>
+            </SpecularButton>
           </div>
         </div>
       </div>

@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Menu, Search, X } from "lucide-react";
 import { BrandLogo } from "./Decorations";
+import SpecularButton from "./SpecularButton";
 
 const navLinks = [
   { label: "Home", href: "#home", active: true },
@@ -52,12 +53,19 @@ export default function Navbar() {
           >
             <Search className="h-[19px] w-[19px]" strokeWidth={2} />
           </button>
-          <a
+          <SpecularButton
             href="#download-app"
-            className="inline-flex h-10 items-center justify-center rounded-full bg-[#087443] px-5 text-[14px] font-semibold text-white shadow-sm transition-colors hover:bg-[#065d35]"
+            size="sm"
+            radius={999}
+            tint="#087443"
+            tintOpacity={1}
+            textColor="#ffffff"
+            lineColor="#a7f3d0"
+            baseColor="#065d35"
+            className="h-10 px-5 text-[14px] font-semibold"
           >
             Download App
-          </a>
+          </SpecularButton>
         </div>
 
         {/* Mobile menu button */}
