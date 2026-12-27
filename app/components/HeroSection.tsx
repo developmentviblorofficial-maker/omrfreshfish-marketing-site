@@ -1,13 +1,26 @@
 import React from "react";
 import TiltedCard from "./TiltedCard";
 import SpecularButton from "./SpecularButton";
+import { MinimalFish, MinimalPrawn, MinimalShell } from "./Decorations";
 
 export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-[#e8faee] py-14 sm:py-18 lg:py-22"
+      className="relative isolate overflow-hidden bg-[#e8faee] py-14 sm:py-18 lg:py-22"
     >
+      <MinimalFish
+        className="pointer-events-none absolute right-3 top-3 -z-10 h-12 w-20 rotate-6 opacity-[0.15] sm:h-16 sm:w-28 lg:right-10 lg:top-8 lg:h-20 lg:w-36"
+        color="#087443"
+      />
+      <MinimalPrawn
+        className="pointer-events-none absolute bottom-3 left-3 -z-10 h-12 w-20 -rotate-6 -scale-x-100 opacity-[0.14] sm:h-16 sm:w-28 lg:bottom-8 lg:left-8 lg:h-20 lg:w-36"
+        color="#087443"
+      />
+      <MinimalShell
+        className="pointer-events-none absolute bottom-4 right-4 -z-10 h-11 w-14 rotate-12 opacity-[0.13] sm:h-14 sm:w-20 lg:bottom-10 lg:right-[44%] lg:h-16 lg:w-20"
+        color="#087443"
+      />
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-8 lg:px-10">
         {/* Left Copy */}
         <div className="lg:col-span-6">

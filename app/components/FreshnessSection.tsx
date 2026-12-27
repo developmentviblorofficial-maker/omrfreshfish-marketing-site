@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
-import { Award, Leaf, ShieldCheck, Truck } from "lucide-react";
-import { SplashDrops, MinimalSquid } from "./Decorations";
+import { Award, ShieldCheck, Truck } from "lucide-react";
+import { MinimalSquid } from "./Decorations";
 
 const highlights = [
   {
@@ -26,38 +26,17 @@ export default function FreshnessSection() {
     <section id="freshness" className="relative isolate overflow-hidden bg-white py-16 sm:py-22 lg:py-26">
       <MinimalSquid className="pointer-events-none absolute bottom-3 right-3 -z-10 h-12 w-20 rotate-6 opacity-[0.15] sm:h-16 sm:w-28 lg:bottom-6 lg:right-8 lg:h-20 lg:w-36" color="#087443" />
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:px-10">
-        {/* Left circular prawn visual */}
+        {/* Left prawn visual */}
         <div className="relative flex justify-center lg:col-span-6">
-          <div className="relative h-[320px] w-[320px] sm:h-[420px] sm:w-[420px] lg:h-[460px] lg:w-[460px]">
-            {/* Mint curved ring */}
-            <div
-              className="pointer-events-none absolute -inset-3 rounded-full bg-gradient-to-tr from-[#d7f5e1] via-[#eafaf0] to-[#c7eed5]"
-              aria-hidden="true"
+          <div className="relative w-full max-w-[460px] lg:max-w-[540px]">
+            <Image
+              src="/images/prawns-plate-v2.png"
+              alt="Fresh prawns arranged on crushed ice with lemon, parsley, and Fresh & Healthy badge"
+              width={920}
+              height={730}
+              unoptimized
+              className="h-auto w-full object-contain"
             />
-
-            {/* Splash drops top-left */}
-            <SplashDrops className="pointer-events-none absolute -left-3 top-2 z-20 h-14 w-14 -rotate-90 sm:h-16 sm:w-16" />
-
-            {/* Image */}
-            <div className="relative z-10 h-full w-full overflow-hidden rounded-full border-[6px] border-white shadow-[0_18px_50px_rgba(8,116,67,0.1)]">
-              <Image
-                src="/images/prawns-plate.jpg"
-                alt="Fresh prawns arranged on crushed ice with lemon and parsley"
-                fill
-                sizes="(max-width: 640px) 320px, (max-width: 1024px) 420px, 460px"
-                className="object-cover"
-              />
-            </div>
-
-            {/* Floating badge */}
-            <div className="absolute right-2 top-3 z-20 flex h-24 w-24 flex-col items-center justify-center rounded-full bg-[#dff5e6] text-center shadow-md sm:right-5 sm:top-4 sm:h-28 sm:w-28">
-              <Leaf className="mb-0.5 h-5 w-5 text-[#087443]" strokeWidth={2.2} />
-              <span className="text-[14px] font-bold italic leading-tight text-[#087443] sm:text-[16px]">
-                Fresh
-                <br />
-                &amp; Healthy
-              </span>
-            </div>
           </div>
         </div>
 
