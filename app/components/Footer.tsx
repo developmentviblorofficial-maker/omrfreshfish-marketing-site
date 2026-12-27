@@ -2,11 +2,11 @@ import React from "react";
 import { BrandLogo, MinimalFish } from "./Decorations";
 
 const quickLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Contact Us", href: "#contact" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Help & Support", href: "#support" },
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact Us", href: "/#contact" },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Help & Support", href: "/#support" },
 ];
 
 export default function Footer() {
@@ -70,7 +70,7 @@ export default function Footer() {
             <p className="mt-4 text-[14px] text-[#c3ddd0]">Download App</p>
             <div className="mt-3 flex flex-wrap gap-3">
               <a
-                href="#download-app"
+                href="/#download-app"
                 className="inline-flex min-w-[116px] flex-col items-center justify-center rounded-xl border border-[#3d6c56] px-4 py-2.5 text-center transition-colors hover:border-[#7ec49f] hover:bg-white/5"
               >
                 <span className="text-[13px] font-bold text-white">
@@ -79,7 +79,7 @@ export default function Footer() {
                 <span className="text-[11px] text-[#b4d2c3]">[store link]</span>
               </a>
               <a
-                href="#download-app"
+                href="/#download-app"
                 className="inline-flex min-w-[116px] flex-col items-center justify-center rounded-xl border border-[#3d6c56] px-4 py-2.5 text-center transition-colors hover:border-[#7ec49f] hover:bg-white/5"
               >
                 <span className="text-[13px] font-bold text-white">
