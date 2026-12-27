@@ -1,5 +1,5 @@
 import React from "react";
-import { MinimalFish } from "./Decorations";
+import { MinimalCrab } from "./Decorations";
 import { Star } from "lucide-react";
 import ReflectiveCard from "./ReflectiveCard";
 
@@ -8,7 +8,7 @@ const placeholders = [1, 2, 3];
 export default function TestimonialsSection() {
   return (
     <section className="relative isolate overflow-hidden bg-white py-16 sm:py-22">
-      <MinimalFish className="pointer-events-none absolute bottom-6 left-8 -z-10 -rotate-6 -scale-x-100 opacity-[0.13] hidden h-20 w-36 md:block" color="#087443" />
+      <MinimalCrab className="pointer-events-none absolute bottom-3 left-3 -z-10 h-12 w-20 -rotate-6 opacity-[0.14] sm:h-16 sm:w-28 lg:bottom-6 lg:left-8 lg:h-20 lg:w-32" color="#087443" />
       <div className="mx-auto max-w-5xl px-5 sm:px-8">
         <h2 className="text-[32px] font-extrabold tracking-[-0.025em] text-[#141918] sm:text-[38px]">
           What Our Customers Say
@@ -24,7 +24,7 @@ export default function TestimonialsSection() {
               theme="light"
               tint="#d9f3e2"
               width="100%"
-              height={270}
+              height="clamp(210px, 26vw, 270px)"
               radius={20}
               roughness={0.3}
               blurStrength={6}

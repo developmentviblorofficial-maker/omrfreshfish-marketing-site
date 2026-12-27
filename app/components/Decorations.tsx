@@ -147,8 +147,152 @@ export function MinimalFish({
         />
         {/* gill */}
         <path d="M30 20C34 25 34 31 30 36" />
+      {/* eye */}
+      <circle cx="19" cy="26" r="1.5" fill={color} stroke="none" />
+      </g>
+    </svg>
+  );
+}
+
+export function MinimalPrawn({
+  className = "",
+  color = "#087443",
+}: {
+  className?: string;
+  color?: string;
+}) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 96 64"
+      fill="none"
+      stroke={color}
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      style={{ overflow: "visible" }}
+    >
+      <g className="prawn-glide">
+        {/* antennae */}
+        <path d="M18 22C10 14 14 6 24 8" />
+        <path d="M16 26C6 22 4 14 10 8" />
+        {/* curved segmented body */}
+        <path d="M18 24C34 12 62 14 72 30C76 37 72 46 62 48C50 50 44 42 48 34C50 28 38 24 24 30Z" />
+        <path d="M40 16C42 22 42 27 38 30" />
+        <path d="M56 18C55 24 53 29 49 32" />
+        {/* legs */}
+        <path d="M28 30L24 40M36 30L33 41M44 33L42 43" />
+        {/* tail fan */}
+        <path className="fish-tail" d="M62 48L78 52M62 48L70 58" style={{ transformOrigin: "62px 48px" }} />
         {/* eye */}
-        <circle cx="19" cy="26" r="1.5" fill={color} stroke="none" />
+        <circle cx="24" cy="23" r="1.5" fill={color} stroke="none" />
+      </g>
+    </svg>
+  );
+}
+
+export function MinimalCrab({
+  className = "",
+  color = "#087443",
+}: {
+  className?: string;
+  color?: string;
+}) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 96 68"
+      fill="none"
+      stroke={color}
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      style={{ overflow: "visible" }}
+    >
+      <g className="crab-scuttle">
+        {/* shell body */}
+        <ellipse cx="48" cy="38" rx="22" ry="15" />
+        {/* eyes */}
+        <path d="M39 24L37 16M57 24L59 16" />
+        <circle cx="37" cy="14" r="2" fill={color} stroke="none" />
+        <circle cx="59" cy="14" r="2" fill={color} stroke="none" />
+        {/* claws */}
+        <g className="crab-claw-left">
+          <path d="M28 32L18 22C12 16 14 8 22 10L19 16L25 14" />
+        </g>
+        <g className="crab-claw-right">
+          <path d="M68 32L78 22C84 16 82 8 74 10L77 16L71 14" />
+        </g>
+        {/* legs */}
+        <path d="M27 42L14 48L10 58M29 47L18 56M69 42L82 48L86 58M67 47L78 56" />
+      </g>
+    </svg>
+  );
+}
+
+export function MinimalSquid({
+  className = "",
+  color = "#087443",
+}: {
+  className?: string;
+  color?: string;
+}) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 96 64"
+      fill="none"
+      stroke={color}
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      style={{ overflow: "visible" }}
+    >
+      <g className="squid-glide">
+        {/* mantle & fins */}
+        <path d="M18 32C28 16 54 12 72 20L86 12L80 32L86 52L72 44C54 52 28 48 18 32Z" />
+        {/* eye */}
+        <circle cx="36" cy="30" r="2" fill={color} stroke="none" />
+        {/* tentacles */}
+        <g className="squid-tentacles">
+          <path d="M18 26C12 22 8 26 4 22" />
+          <path d="M18 32C11 32 9 36 3 34" />
+          <path d="M18 38C12 42 8 40 4 46" />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
+export function MinimalShell({
+  className = "",
+  color = "#087443",
+}: {
+  className?: string;
+  color?: string;
+}) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 80 72"
+      fill="none"
+      stroke={color}
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      style={{ overflow: "visible" }}
+    >
+      <g className="shell-bob">
+        {/* scalloped top */}
+        <path d="M12 40C8 24 22 10 40 10C58 10 72 24 68 40L52 56H28L12 40Z" />
+        {/* hinge base */}
+        <path d="M24 56L28 62H52L56 56" />
+        {/* ribs */}
+        <path d="M40 10V56M26 14L34 56M54 14L46 56" />
       </g>
     </svg>
   );

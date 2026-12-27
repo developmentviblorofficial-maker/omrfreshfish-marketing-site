@@ -1,5 +1,5 @@
 import React from "react";
-import { MinimalFish } from "./Decorations";
+import { MinimalSquid } from "./Decorations";
 import SpecularButton from "./SpecularButton";
 import Image from "next/image";
 
@@ -20,7 +20,7 @@ export default function CtaBanner() {
         aria-hidden="true"
       />
 
-      <MinimalFish className="pointer-events-none absolute left-10 top-8 z-[1] -rotate-6 opacity-[0.2] hidden h-20 w-36 md:block" color="#ffffff" />
+      <MinimalSquid className="pointer-events-none absolute left-3 top-4 z-[1] h-12 w-20 -rotate-6 opacity-[0.2] sm:h-16 sm:w-28 lg:left-10 lg:top-8 lg:h-20 lg:w-36" color="#ffffff" />
       <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8">
         <h2 className="text-[32px] font-extrabold leading-[1.16] tracking-[-0.025em] text-white sm:text-[42px] lg:text-[46px]">
           Bring Home the Goodness of Fresh Seafood.

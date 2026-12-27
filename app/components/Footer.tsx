@@ -12,7 +12,7 @@ const quickLinks = [
 export default function Footer() {
   return (
     <footer id="footer" className="relative isolate overflow-hidden bg-[#0b3d26] text-[#d4e8dc]">
-      <MinimalFish className="pointer-events-none absolute bottom-6 right-8 -z-10 rotate-6 opacity-[0.1] hidden h-20 w-36 md:block" color="#ffffff" />
+      <MinimalFish className="pointer-events-none absolute bottom-3 right-3 -z-10 h-12 w-20 rotate-6 opacity-[0.12] sm:h-16 sm:w-28 lg:bottom-6 lg:right-8 lg:h-20 lg:w-36" color="#ffffff" />
       <div
         id="contact"
         className="mx-auto max-w-7xl px-5 pb-12 pt-16 sm:px-8 lg:px-10"

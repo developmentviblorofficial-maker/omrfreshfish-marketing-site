@@ -25,7 +25,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-7 lg:gap-8">
+        <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
             <a
               key={link.label}
@@ -45,7 +45,7 @@ export default function Navbar() {
         </nav>
 
         {/* Actions */}
-        <div className="hidden md:flex items-center gap-3.5">
+        <div className="hidden lg:flex items-center gap-3.5">
           <button
             type="button"
             aria-label="Search seafood"
@@ -73,7 +73,7 @@ export default function Navbar() {
           type="button"
           aria-label="Toggle menu"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="flex md:hidden h-10 w-10 items-center justify-center rounded-lg text-[#087443] hover:bg-[#e8f8ed]"
+          className="flex lg:hidden h-10 w-10 items-center justify-center rounded-lg text-[#087443] hover:bg-[#e8f8ed]"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -81,7 +81,7 @@ export default function Navbar() {
 
       {/* Mobile Dropdown */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-[#e5efe8] bg-white px-5 py-4 shadow-md">
+        <div className="lg:hidden border-t border-[#e5efe8] bg-white px-5 py-4 shadow-md">
           <nav className="flex flex-col gap-3">
             {navLinks.map((link) => (
               <a

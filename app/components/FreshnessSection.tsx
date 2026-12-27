@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { Award, Leaf, ShieldCheck, Truck } from "lucide-react";
-import { SplashDrops, MinimalFish } from "./Decorations";
+import { SplashDrops, MinimalSquid } from "./Decorations";
 
 const highlights = [
   {
@@ -24,7 +24,7 @@ const highlights = [
 export default function FreshnessSection() {
   return (
     <section id="freshness" className="relative isolate overflow-hidden bg-white py-16 sm:py-22 lg:py-26">
-      <MinimalFish className="pointer-events-none absolute bottom-6 right-8 -z-10 rotate-6 opacity-[0.13] hidden h-20 w-36 md:block" color="#087443" />
+      <MinimalSquid className="pointer-events-none absolute bottom-3 right-3 -z-10 h-12 w-20 rotate-6 opacity-[0.15] sm:h-16 sm:w-28 lg:bottom-6 lg:right-8 lg:h-20 lg:w-36" color="#087443" />
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:px-10">
         {/* Left circular prawn visual */}
         <div className="relative flex justify-center lg:col-span-6">
@@ -66,8 +66,8 @@ export default function FreshnessSection() {
           <span className="mb-5 block h-1 w-20 rounded-full bg-[#087443]" />
 
           <h2 className="text-[34px] font-extrabold leading-[1.12] tracking-[-0.025em] text-[#064e32] sm:text-[42px] lg:text-[46px]">
-            Freshness Makes Every
-            <br />
+            Freshness Makes Every{" "}
+            <br className="hidden sm:block" />
             Meal Special.
           </h2>
 

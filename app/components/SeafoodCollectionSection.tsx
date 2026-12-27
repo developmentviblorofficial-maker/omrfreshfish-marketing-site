@@ -1,6 +1,6 @@
 import React from "react";
 import { ArrowRight, Fish, Shell, ShieldCheck, Sparkles, UtensilsCrossed, Waves } from "lucide-react";
-import { LeafPair, MinimalFish } from "./Decorations";
+import { LeafPair, MinimalCrab } from "./Decorations";
 import TiltedCard from "./TiltedCard";
 import SpecularButton from "./SpecularButton";
 
@@ -55,7 +55,7 @@ export default function SeafoodCollectionSection() {
       id="collection"
       className="relative isolate overflow-hidden bg-[#f5fbf7] py-16 sm:py-22 lg:py-24"
     >
-      <MinimalFish className="pointer-events-none absolute right-8 top-6 -z-10 rotate-6 opacity-[0.13] hidden h-20 w-36 md:block" color="#087443" />
+      <MinimalCrab className="pointer-events-none absolute right-3 top-3 -z-10 h-12 w-20 rotate-6 opacity-[0.15] sm:h-16 sm:w-28 lg:right-8 lg:top-6 lg:h-20 lg:w-32" color="#087443" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         {/* Header */}
         <div className="flex flex-col items-center text-center">

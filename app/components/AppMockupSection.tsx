@@ -35,7 +35,7 @@ export default function AppMockupSection() {
       id="download-app"
       className="relative isolate overflow-hidden bg-[#e8f8ed] py-16 sm:py-22 lg:py-26"
     >
-      <MinimalFish className="pointer-events-none absolute bottom-6 left-8 -z-10 -rotate-6 opacity-[0.16] hidden h-20 w-36 md:block" color="#087443" />
+      <MinimalFish className="pointer-events-none absolute bottom-3 left-3 -z-10 h-12 w-20 -rotate-6 opacity-[0.16] sm:h-16 sm:w-28 lg:bottom-6 lg:left-8 lg:h-20 lg:w-36" color="#087443" />
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:px-10">
         {/* Left Copy */}
         <div className="lg:col-span-6">
@@ -50,7 +50,7 @@ export default function AppMockupSection() {
             ordering experience with the OMR Fresh Fish mobile app.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3.5">
+          <div className="mt-8 grid grid-cols-1 gap-3.5 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
             <SpecularButton
               href="#footer"
               size="md"

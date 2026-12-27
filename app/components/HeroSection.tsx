@@ -1,5 +1,4 @@
 import React from "react";
-import { SplashDrops } from "./Decorations";
 import TiltedCard from "./TiltedCard";
 import SpecularButton from "./SpecularButton";
 
@@ -30,7 +29,7 @@ export default function HeroSection() {
             sourced, hygienically handled, and delivered to your home.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-4">
+          <div className="mt-8 grid grid-cols-1 gap-3.5 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
             <SpecularButton
               href="#collection"
               size="md"
@@ -63,14 +62,6 @@ export default function HeroSection() {
         {/* Right Hero Visual */}
         <div className="relative flex justify-center lg:col-span-6 lg:justify-end">
           <div className="relative w-full max-w-[540px]">
-            {/* Organic mint arch backdrop */}
-            <div
-              className="pointer-events-none absolute -top-7 left-1/2 h-[96%] w-[88%] -translate-x-1/2 rounded-t-[240px] rounded-b-[160px] bg-[#c7eed5]/70"
-              aria-hidden="true"
-            />
-            {/* Splash drops */}
-            <SplashDrops className="pointer-events-none absolute -right-1 top-2 z-20 h-14 w-14 sm:right-2 sm:top-3 sm:h-16 sm:w-16" />
-
             <div className="relative z-10 aspect-[1080/760] w-full">
               <TiltedCard
                 imageSrc="/images/hero-seafood.jpg"

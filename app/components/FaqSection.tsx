@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { MinimalFish } from "./Decorations";
+import { MinimalShell } from "./Decorations";
 import SpecularButton from "./SpecularButton";
 import { ChevronDown } from "lucide-react";
 
@@ -38,7 +38,7 @@ export default function FaqSection() {
 
   return (
     <section id="faq" className="relative isolate overflow-hidden bg-[#f8faf8] py-16 sm:py-22">
-      <MinimalFish className="pointer-events-none absolute right-8 top-6 -z-10 rotate-6 opacity-[0.13] hidden h-20 w-36 md:block" color="#087443" />
+      <MinimalShell className="pointer-events-none absolute right-3 top-3 -z-10 h-12 w-16 rotate-6 opacity-[0.15] sm:h-16 sm:w-24 lg:right-8 lg:top-6 lg:h-20 lg:w-24" color="#087443" />
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
         <h2 className="text-[32px] font-extrabold tracking-[-0.025em] text-[#141918] sm:text-[38px]">
           Got Questions? We&apos;ve Got Answers.
