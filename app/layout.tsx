@@ -10,7 +10,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const SITE_URL = "https://omrfreshfish.com";
+const SITE_URL = "https://www.omrfreshfish.com";
 const SITE_NAME = "OMR Fresh Fish";
 const DEFAULT_TITLE =
   "OMR Fresh Fish — Fresh Seafood Delivery in OMR, Chennai";

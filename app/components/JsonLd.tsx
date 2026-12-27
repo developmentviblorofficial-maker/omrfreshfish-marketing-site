@@ -1,6 +1,6 @@
 import React from "react";
 
-const BASE_URL = "https://omrfreshfish.com";
+const BASE_URL = "https://www.omrfreshfish.com";
 
 const organizationSchema = {
   "@context": "https://schema.org",

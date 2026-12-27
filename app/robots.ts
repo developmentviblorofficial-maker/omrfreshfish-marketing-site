@@ -9,8 +9,8 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://omrfreshfish.com/sitemap.xml",
-    host: "https://omrfreshfish.com",
+    sitemap: "https://www.omrfreshfish.com/sitemap.xml",
+    host: "https://www.omrfreshfish.com",
   };
 }
 
