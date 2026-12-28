@@ -1,5 +1,6 @@
 import React from "react";
-import { BrandLogo, MinimalFish } from "./Decorations";
+import { BrandLogo } from "./Decorations";
+import GlowingFishLoader from "./GlowingFishLoader";
 
 const quickLinks = [
   { label: "Home", href: "/" },
@@ -12,10 +13,20 @@ const quickLinks = [
 export default function Footer() {
   return (
     <footer id="footer" className="relative isolate overflow-hidden bg-[#0b3d26] text-[#d4e8dc]">
-      <MinimalFish className="pointer-events-none absolute bottom-3 right-3 -z-10 h-12 w-20 rotate-6 opacity-[0.12] sm:h-16 sm:w-28 lg:bottom-6 lg:right-8 lg:h-20 lg:w-36" color="#ffffff" />
+      {/* Theme-matched glowing fish gliding smoothly across the entire footer */}
+      <div
+        className="footer-fish-track pointer-events-none z-0 -mt-20 opacity-95 sm:opacity-100"
+        aria-hidden="true"
+      >
+        <div className="footer-fish-flip">
+          <div className="footer-fish-bob">
+            <GlowingFishLoader className="h-40 w-40 brightness-125 saturate-125 drop-shadow-[0_0_28px_rgba(52,211,153,0.75)] sm:h-40 sm:w-40 lg:h-44 lg:w-44" />
+          </div>
+        </div>
+      </div>
       <div
         id="contact"
-        className="mx-auto max-w-7xl px-5 pb-12 pt-16 sm:px-8 lg:px-10"
+        className="relative z-10 mx-auto max-w-7xl px-5 pb-12 pt-16 sm:px-8 lg:px-10"
       >
         <div
           id="support"
